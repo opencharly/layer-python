@@ -59,7 +59,7 @@ are not the supported path. Add dependencies to `pixi.toml` and regenerate
 - `charly.yml` — the `python:` candy entity (the `require:` on `layer-pixi` and
   the `check:` assertions) and the embedded `python-skill:` skill entity.
 - `pixi.toml` / `pixi.lock` — the conda-forge environment pinning CPython 3.13.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
